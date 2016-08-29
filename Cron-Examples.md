@@ -12,7 +12,7 @@
 
 `| | +---------- Hour              (range: 0-23)`
 
-`| `+------------ Minute            (range: 0-59)`
+`| +------------ Minute            (range: 0-59)`
 
 
 # Example
