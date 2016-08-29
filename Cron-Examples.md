@@ -23,7 +23,7 @@
 
 ## Run every four hours
 
-`* */4 * * * python /opt/TheaterTrailers/theaterTrailers.py`
+`00 */4 * * * python /opt/TheaterTrailers/theaterTrailers.py`
 
 ## See more examples at:
 
