@@ -21,7 +21,7 @@
 
 `41 3 * * * python /opt/TheaterTrailers/theaterTrailers.py`
 
-## Run every four hours
+## Run every four hours, on the hour
 
 `00 */4 * * * python /opt/TheaterTrailers/theaterTrailers.py`
 
