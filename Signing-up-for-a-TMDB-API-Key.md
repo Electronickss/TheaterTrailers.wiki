@@ -12,7 +12,7 @@
 
 ### Click API, then "click here" under Request an API Key
 
-![API](http://i.imgur.com/0cgBYjP.png)
+![API](http://i.imgur.com/4OJVKVK.png)
 
 ### Fill out the "Request an API Key" form
 
